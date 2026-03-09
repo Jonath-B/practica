@@ -1,0 +1,28 @@
+body {
+  margin:0;
+  padding:0;
+}
+
+nav {
+  background-color:black;
+  height:50px;
+  display:flex;
+  justify-content:space-between;
+}
+
+nav a {
+  color:crimson;
+  text-decoration:none;
+  margin:auto;
+  
+}
+
+nav a:hover {
+  color:maroon;
+}
+
+
+.galeria {
+  width:200px;
+  height:150px;
+}
